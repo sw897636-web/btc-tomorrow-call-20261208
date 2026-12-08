@@ -9,14 +9,16 @@ Standard library only; the output is deterministic.
 import os
 
 # Anchored at build time (2026-12-08 ~00:45 UTC): BTC ~$46,923
-# (Finnhub/Binance BTC/USDT) after Saturday's $40,892 low; Dec 7 high
-# $48,767. Catalyst: FOMC decision Wed Dec 9, 2pm ET, ~95% priced for
-# a 25bp hike to 4.00-4.25%.
+# (Finnhub/Binance BTC/USDT) after Saturday's $40,892 low; Monday
+# Dec 7 high $48,766.96, rounded to $48,767. Catalyst: FOMC decision
+# Wed Dec 9, 2pm ET; the 25bp hike is ~93.5% priced in, so the move
+# comes from a hawkish dot plot, not the hike itself. Invalidation:
+# above $48,767, Monday's high.
 CALL = (
-    "Bitcoin's snapback from Saturday's $40,892 low runs into the Fed's "
-    "widely expected quarter-point hike, decided at 2pm ET Wednesday, "
-    "with a stronger dollar draining the bid. "
-    "It fades to $45,000 tomorrow, dead above $48,800, the week's high."
+    "BTC fades to $45,000 by Wednesday's 2pm ET Fed decision as a "
+    "priced-in 25bp hike turns hawkish on the dot plot, pressuring "
+    "risk assets. "
+    "Invalid above $48,767, Monday's high."
 )
 
 

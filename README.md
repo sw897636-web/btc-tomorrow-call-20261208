@@ -10,16 +10,17 @@ An entry for the [BTC Tomorrow: Sharpest Price Call Wins](https://make.fun/bount
 for 2026-12-09 to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
 The call is anchored to the live BTC price at build time (2026-12-08 ~00:45 UTC,
 about $46,923 on Finnhub/Binance BTC/USDT) and to the one catalyst that lands
-tomorrow: the FOMC rate decision at 2pm ET on Wednesday, December 9, with
-markets pricing about a 95% chance of a quarter-point hike.
+tomorrow: the FOMC rate decision at 2pm ET on Wednesday, December 9.
+The quarter-point hike is about 93.5% priced in, so the move comes
+from the dot plot turning hawkish, not from the hike itself.
 
 ## The call
 
-> Bitcoin's snapback from Saturday's $40,892 low runs into the Fed's widely expected quarter-point hike, decided at 2pm ET Wednesday, with a stronger dollar draining the bid. It fades to $45,000 tomorrow, dead above $48,800, the week's high.
+> BTC fades to $45,000 by Wednesday's 2pm ET Fed decision as a priced-in 25bp hike turns hawkish on the dot plot, pressuring risk assets. Invalid above $48,767, Monday's high.
 
-Two sentences, 239 characters. One direction (down to $45,000), one catalyst
-(the December 9 FOMC decision), one exact invalidation level (above $48,800,
-the week's high).
+Two sentences, 173 characters. One direction (down to $45,000), one catalyst
+(the December 9 FOMC decision turning hawkish on the dot plot), one exact
+invalidation level (above $48,767, Monday's high).
 
 ## Run
 
